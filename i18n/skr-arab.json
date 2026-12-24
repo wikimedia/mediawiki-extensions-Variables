@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"variables-desc": "مضمون دے دائرے وچ متحرک متغیراں نال کم کرݨ دی اجازت ݙیوݨ آلے پارسر فنکشن",
+	"variables-config-disabledfunctions": "فنکشنز دی صف مقرر کرݨ دی اجازت ݙیندے جیہڑے وکی وچ دستیاب کائنی ہووݨے چاہیدن۔ فنکشن شامل کریندے ہوئے کوئی # نہ لکھو۔\nمثال دے طور تے: $egVariablesDisabledFunctions = [ 'var_final', 'vardefineecho' ]; // to disable '#var_final' and '#vardefineecho' functions",
+	"variables-config-arevolatile": "#var تے #varexists پارسر فنکشنز کوں غیر مستحکم سمجھدے تاں جو ٹیمپلیٹ کیشنگ دی وجہ کنوں غیر متوقع رویہ نہ تھیوے۔ ایہ بند کرݨ نال پرانا رویہ ولا آ ویندے۔"
+}
